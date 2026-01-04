@@ -7,8 +7,8 @@
 <details open>
 <summary><strong>💿 Installation</strong></summary>
 
-* [🍓 Raspberry Pi](Installation-raspberrypi.md)
-* [🐧 Linux](Installation-raspberrypi.md)
+* [🍓 Raspberry Pi](https://github.com/mkollegger/iot/wiki/Installation-raspberrypi)
+* [🐧 Linux](https://github.com/mkollegger/iot/wiki/Installation-linux)
 * [🔌 Arduino Meadow](Installation-Arduino-Meadow)
 * [🪟 Windows](Installation-Windows)
 
