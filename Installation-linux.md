@@ -1,4 +1,4 @@
-# Allgemeines nützliches für (embedded) Linux Entwicklung
+# Allgemeines Nützliches für (embedded) Linux-Entwicklung
 
 ## Paketmanager und nützliche Tools
 

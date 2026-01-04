@@ -17,10 +17,7 @@
 <details open>
 <summary><strong>📖 Tutorials</strong></summary>
 
-* [💡 HelloPi LED Example](Tutorials-HelloPi-LED-Example)
-* [🔌 GPIO Basics](Tutorials-GPIO-Basics)
-* [🐛 Remote Debugging](Tutorials-Remote-Debugging)
-* [📦 Deployment](Tutorials-Deployment)
+* [💡 HelloPi LED/Deployment/Remote Debugging Tutorial](Tutorials-HelloPi-LED-Example)
 
 </details>
 
