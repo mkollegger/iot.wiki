@@ -7,8 +7,8 @@
 <details open>
 <summary><strong>💿 Installation</strong></summary>
 
-* [🍓 Raspberry Pi](installation-Raspberry-Pi)
-* [🐧 Linux](installation-Linux)
+* [🍓 Raspberry Pi](Installation-raspberrypi.md)
+* [🐧 Linux](Installation-raspberrypi.md)
 * [🔌 Arduino Meadow](Installation-Arduino-Meadow)
 * [🪟 Windows](Installation-Windows)
 
