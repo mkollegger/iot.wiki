@@ -1,49 +1,50 @@
-# Willkommen im mkollegger/iot Wiki
+# Welcome to the mkollegger/iot Wiki
+*This document is also available in other languages: [Deutsch](https://github.com/mkollegger/iot/wiki/Home-de)*
 
-Willkommen zur Dokumentation des **mkollegger/iot** Projekts – einer Sammlung von C# Bibliotheken für eingebettete Systeme mit Fokus auf moderne . NET-Entwicklung.
+Welcome to the **mkollegger/iot** project documentation – a collection of C# libraries for embedded systems with a focus on modern .NET development.
 
-## 🎯 Über das Projekt
+## 🎯 About the Project
 
-Dieses Projekt bietet C# Libraries für Embedded Systems, einschließlich Chip-Support und Hardware-Abstraktionen. Es enthält Installationsanleitungen für verschiedene Plattformen wie Raspberry Pi, Arduino Meadow und andere eingebettete Geräte, mit einem starken Fokus auf moderne C# Entwicklung mit .NET 10.
+This project provides C# libraries for embedded systems, including chip support and hardware abstractions. It contains installation guides for various platforms such as Raspberry Pi, Arduino Meadow, and other embedded devices, with a strong focus on modern C# development with .NET 10.
 
-## 📚 Hauptbereiche
+## 📚 Main Areas
 
-### 🔧 Bibliotheken & Komponenten
+### 🔧 Libraries & Components
 
-Das Projekt enthält mehrere spezialisierte NuGet-Pakete im `src/Nuget` Verzeichnis:
+The project contains several specialized NuGet packages in the `src/Nuget` directory:
 
-- **Mks.Iot.Ftdi** - FTDI-Chip-Unterstützung für USB-zu-Serial/GPIO-Kommunikation
-- **Mks.Iot.I2c** - I2C-Bus-Kommunikation für Sensoren und Peripheriegeräte
+- **Mks.Iot.Ftdi** - FTDI chip support for USB-to-Serial/GPIO communication
+- **Mks.Iot.I2c** - I2C bus communication for sensors and peripheral devices
 
-### 💡 Beispiele & Tutorials
+### 💡 Examples & Tutorials
 
-Im `samples` Verzeichnis finden Sie praktische Implementierungen: 
+In the `samples` directory, you'll find practical implementations: 
 
-#### **[HelloPi](https://github.com/mkollegger/iot/tree/main/samples/hellopi)** - Ihr Einstieg in die Raspberry Pi Entwicklung
+#### **[HelloPi](https://github.com/mkollegger/iot/tree/main/samples/hellopi)** - Your Entry Point into Raspberry Pi Development
 
-Ein einfaches aber aussagekräftiges Beispiel, das demonstriert wie man .NET 10 Anwendungen für den Raspberry Pi entwickelt, deployed und remote debuggt.
+A simple yet meaningful example that demonstrates how to develop, deploy, and remote debug .NET 10 applications for the Raspberry Pi.
 
 **Features:**
-- 🔴 Steuerung von 2 LEDs über GPIO
-- 💻 Unterstützung für Visual Studio Code und Visual Studio 2026
-- 🔍 Remote Deployment und Debugging
-- 📖 Einfache Projektstruktur für erste Schritte
+- 🔴 Control of 2 LEDs via GPIO
+- 💻 Support for Visual Studio Code and Visual Studio 2026
+- 🔍 Remote deployment and debugging
+- 📖 Simple project structure for getting started
 
-**Was Sie lernen:**
-- GPIO-Zugriff unter .NET 10
-- Hardware-Steuerung auf dem Raspberry Pi
-- Cross-Platform Deployment
-- Remote-Debugging von Visual Studio/VS Code
+**What You'll Learn:**
+- GPIO access with .NET 10
+- Hardware control on the Raspberry Pi
+- Cross-platform deployment
+- Remote debugging from Visual Studio/VS Code
 
-## 🚀 Unterstützte Plattformen
+## 🚀 Supported Platforms
 
-Das Projekt ist plattformübergreifend konzipiert und unterstützt: 
+The project is designed to be cross-platform and supports: 
 
-### **IoT-Geräte**
-- Raspberry Pi (empfohlen: Pi 4 oder neuer)
+### **IoT Devices**
+- Raspberry Pi (recommended: Pi 4 or newer)
 - Arduino
 - ESP32
-- Andere Embedded-Systeme
+- Other embedded systems
 
 ### **Desktop**
 - Windows PCs
@@ -55,98 +56,95 @@ Das Projekt ist plattformübergreifend konzipiert und unterstützt:
 - Smartphones
 
 ### **Cloud & Edge**
-- Container
-- Cloud-Infrastruktur
+- Containers
+- Cloud infrastructure
 
-## 📖 Dokumentationsstruktur
+## 📖 Documentation Structure
 
-Die Dokumentation ist in folgende Bereiche unterteilt:
+The documentation is divided into the following areas:
 
-| Bereich | Beschreibung |
-|---------|--------------|
-| **Installationsanleitungen** | Schritt-für-Schritt-Anleitungen für verschiedene Plattformen |
-| **Konfigurationshinweise** | Setup und Konfiguration der Entwicklungsumgebung |
-| **Verwendungsbeispiele** | Praktische Code-Beispiele und Best Practices |
-| **Troubleshooting** | Lösungen für häufige Probleme |
+| Area | Description |
+|------|-------------|
+| **Installation Guides** | Step-by-step guides for various platforms |
+| **Configuration Notes** | Setup and configuration of the development environment |
+| **Usage Examples** | Practical code examples and best practices |
+| **Troubleshooting** | Solutions for common problems |
 
-## 🎓 Erste Schritte
+## 🎓 Getting Started
 
-### Voraussetzungen
+### Prerequisites
 
-**Für IoT-Geräte (z.B. Raspberry Pi):**
-- IoT-Hardware (Raspberry Pi 4 oder neuer empfohlen)
-- .NET 10 SDK installiert
-- GPIO-Zugriff und entsprechende Peripherie (LEDs, Sensoren, etc.)
+**For IoT Devices (e.g., Raspberry Pi):**
+- IoT hardware (Raspberry Pi 4 or newer recommended)
+- .NET 10 SDK installed
+- GPIO access and appropriate peripherals (LEDs, sensors, etc.)
 
-**Für Desktop & Mobile:**
-- Windows, macOS oder Linux
+**For Desktop & Mobile:**
+- Windows, macOS, or Linux
 - .NET 10 SDK
-- Visual Studio Code oder Visual Studio 2026
+- Visual Studio Code or Visual Studio 2026
 
-**Allgemein:**
-- Grundkenntnisse in C# und .NET
-- Git für Versionskontrolle
+**General:**
+- Basic knowledge of C# and .NET
+- Git for version control
 
 ### Quick Start
 
-1. **Repository klonen:**
+1. **Clone repository:**
    ```bash
    git clone https://github.com/mkollegger/iot.git
    cd iot
    ```
 
-2. **Beispielprojekt öffnen:**
+2. **Open sample project:**
    ```bash
    cd samples/hellopi
    ```
 
-3. **Build und Ausführung:**
-   - Siehe die detaillierten Anleitungen in den Wiki-Seiten (folgen in Kürze)
+3. **Build and run:**
+   - See detailed instructions in the Wiki pages (coming soon)
 
-## 📋 Wichtige Wiki-Seiten
+## 📋 Important Wiki Pages
 
-- **[Installation Guide - Raspberry Pi]** *(coming soon)* - Detaillierte Anleitung für die Raspberry Pi Einrichtung
-- **[Installation Guide - Linux]** *(coming soon)* - Linux-spezifische Installationsschritte
-- **[HelloPi Tutorial](https://github.com/mkollegger/iot/tree/main/samples/hellopi)** - Ihr erster Einstieg in die IoT-Entwicklung
+- **[Installation Guide - Raspberry Pi]** *(coming soon)* - Detailed guide for Raspberry Pi setup
+- **[Installation Guide - Linux]** *(coming soon)* - Linux-specific installation steps
+- **[HelloPi Tutorial](https://github.com/mkollegger/iot/tree/main/samples/hellopi)** - Your first entry into IoT development
 
-## 🛠️ Entwicklung
+## 🛠️ Development
 
-### Projektstruktur
+### Project Structure
 
 ```
 mkollegger/iot/
-├── src/              # Quellcode und NuGet-Pakete
-│   ├── Nuget/        # NuGet-Bibliotheken
-│   └── Tests/        # Unit Tests
-├── samples/          # Beispielprojekte
-│   └── hellopi/      # Raspberry Pi LED-Beispiel
-└── doc/              # Zusätzliche Dokumentation
+├── src/              # Source code and NuGet packages
+│   ├── Nuget/        # NuGet libraries
+│   └── Tests/        # Unit tests
+├── samples/          # Sample projects
+│   └── hellopi/      # Raspberry Pi LED example
+└── doc/              # Additional documentation
 ```
 
-### Technologie-Stack
+### Technology Stack
 
-- **Sprache:** C# 100%
+- **Language:** C# 100%
 - **Framework:** .NET 10
-- **Lizenz:** MIT License
-- **Plattformen:** Windows, Linux, macOS, Embedded Systems
+- **License:** MIT License
+- **Platforms:** Windows, Linux, macOS, Embedded Systems
 
-## 🤝 Mitwirken
+## 🤝 Contributing
 
-Vorschläge für neue Beispiele und Verbesserungen sind willkommen!  
+Suggestions for new examples and improvements are welcome!  
 
 ## 📞 Support & Community
 
 - **Issues:** [GitHub Issues](https://github.com/mkollegger/iot/issues)
-- **Discussions:** Nutzen Sie GitHub Issues für Fragen und Diskussionen
+- **Discussions:** Use GitHub Issues for questions and discussions
 - **Source Code:** [GitHub Repository](https://github.com/mkollegger/iot)
 
-## 📄 Lizenz
+## 📄 License
 
-Dieses Projekt ist unter der MIT-Lizenz lizenziert. Details finden Sie in der [LICENSE](https://github.com/mkollegger/iot/blob/main/LICENSE) Datei.
+This project is licensed under the MIT License. For details, see the [LICENSE](https://github.com/mkollegger/iot/blob/main/LICENSE) file.
 
 ---
 
-**Zuletzt aktualisiert:** Januar 2026  
-**Version:** 1.0  
-**Maintainer:** mkollegger
-
+**Last updated:** January 2026  
