@@ -15,7 +15,7 @@
 <details open>
 <summary><strong>📖 Tutorials</strong></summary>
 
-* [💡 HelloPi LED/Deployment/Remote Debugging Tutorial](Tutorials-HelloPi-LED-Example)
+* [💡 HelloPi LED/Deployment/Remote Debugging Tutorial](https://github.com/mkollegger/iot/wiki/Tutorials-HelloPiExample)
 
 </details>
 
