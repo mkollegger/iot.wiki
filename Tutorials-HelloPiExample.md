@@ -34,7 +34,7 @@ The following hardware and settings were used to create the tutorial:
 - Raspberry Pi 5 Model B Rev 1.0 with Debian GNU/Linux 13 (trixie) (64bit)
 - user on Pi **mike**
 - IP of the Pi: **192.168.178.69**
-- Samba Share: **\\192.168.178.69\share** mapped to **/home/mike/shared/debug/** on the Pi
+- Samba Share: **\\192.168.178.69\share** mapped to **/home/mike/shared** on the Pi
 - Yellow LED (with integrated resistor) on Pin 21
 ## Remote Deployment
 If the Samba server is working, you can deploy directly to the Pi. The only important thing is that the correct path in the csproj and the correct target architecture are specified:
