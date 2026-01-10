@@ -9,9 +9,15 @@
 sudo apt update
 sudo apt upgrade -y
 ```
-
-Midnight Commander installieren
+### Midnight Commander installieren
 ```bash
 sudo apt install mc
+```
+### Infos zur Hardware und OS
+```bash
+cat /proc/device-tree/model
+. /etc/os-release && echo "$PRETTY_NAME"
+uname -r
+uname -m
 ```
 
