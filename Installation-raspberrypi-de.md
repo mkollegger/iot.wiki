@@ -114,10 +114,12 @@ Um Dateien im Netzwerk freizugeben, wird Samba verwendet. Folgen Sie der offizie
    Am Ende folgendes einfügen:
    ```
    [share]
-      path = /home/<username>/share
-      read only = no
-      public = yes
-      writable = yes
+      path = /home/[USERNAME]/shared
+      browseable = yes
+      writeable = yes
+      create mask = 0775
+      directory mask = 0775
+      public = no
    ```
 6. Samba Server neu starten
    ```bash
@@ -128,7 +130,7 @@ Um Dateien im Netzwerk freizugeben, wird Samba verwendet. Folgen Sie der offizie
 
 Einfach im Windows Explorer in der Adresszeile auf den Raspberry Pi zugreifen mit:
 ```
-\\<IP-ODER-HOSTNAME-PI>\shared
+\\<IP-ODER-HOSTNAME-PI>\share
 ```
 Danach Benutzer und Passwort angeben nach Aufforderung.
 
