@@ -130,7 +130,7 @@ To share files on the network, Samba is used. Follow the official Raspberry Pi d
 
 Simply access the Raspberry Pi in Windows Explorer's address bar with:
 ```
-\\<IP-OR-HOSTNAME-PI>\shared
+\\<IP-OR-HOSTNAME-PI>\share
 ```
 Then enter username and password when prompted.
 
