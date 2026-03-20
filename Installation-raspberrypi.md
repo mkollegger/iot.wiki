@@ -114,10 +114,12 @@ To share files on the network, Samba is used. Follow the official Raspberry Pi d
    Add the following at the end:
    ```
    [share]
-      path = /home/<username>/share
-      read only = no
-      public = yes
-      writable = yes
+      path = /home/[USERNAME]/shared
+      browseable = yes
+      writeable = yes
+      create mask = 0775
+      directory mask = 0775
+      public = no
    ```
 6. Restart Samba server
    ```bash
