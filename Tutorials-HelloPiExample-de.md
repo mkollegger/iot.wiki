@@ -63,7 +63,7 @@ Leider gibt es nach wie vor keinen komplett integrierten Weg in Visual Studio 20
 
 ![Debugging Visual Studio 2026](_assets/dbgvs2026.png)
 
-Remote Debugging in Visual Studio Code
+# Remote Debugging in Visual Studio Code
 Folgenden Weg verwendet der Autor:
 - Anpassen der [launch.json](https://github.com/mkollegger/iot/blob/main/samples/hellopi/.vscode/launch.json) im Ordner ```.vscode```
 - Starten der Anwendung:
