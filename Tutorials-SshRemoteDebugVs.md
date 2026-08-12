@@ -26,22 +26,19 @@ Files relevant to this tutorial:
 - `Properties/launchSettings.json` – contains the `SshRemoteAttach` profiles
 - `hellodebugger.csproj` – target architectures (`osx-arm64`, `win-x64`, `linux-arm64`, `win-arm64`)
 
-![Placeholder: Solution Explorer with hellodebugger](_assets/vsext-solution-explorer.png)
-<!-- TODO Screenshot: Solution Explorer with the hellodebugger project open, Properties/launchSettings.json visible -->
+![Solution Explorer mit hellodebugger](_assets/vsext-solution-explorer.png)
 
 ## Step 2: Adjust the SSH profile
 
 Open `Properties/launchSettings.json` and adjust an existing `SshRemoteAttach` profile (e.g. "Remote Pi") for your own environment: `sshHost`, `sshUser`, `remoteVsDbgPath`, `remoteDotnetPath`, `remoteWorkingDirectory`, `remoteAppDll`. Details on each property are in the table in [the setup guide, Step 5](https://github.com/mkollegger/iot/wiki/setup-sshremotedbg#step-5-create-an-sshremoteattach-profile-in-launchsettingsjson).
 
-![Placeholder: launchSettings.json in the editor](_assets/vsext-launchsettings.png)
-<!-- TODO Screenshot: launchSettings.json in the Visual Studio editor with an adjusted SshRemoteAttach profile -->
+![launchSettings.json im Editor](_assets/vsext-launchsettings.png)
 
 ## Step 3: Select the profile
 
 Use the **SSH Remote Attach → SSH Profiles → Select SSH Profile...** toolbar (or the same command in the Extensions menu) to pick the profile to use, e.g. "Remote Pi" or "Remote MAC". If only one `SshRemoteAttach` profile exists, it is used automatically.
 
-![Placeholder: profile selection dialog](_assets/vsext-select-profile.png)
-<!-- TODO Screenshot: "Select SSH Profile..." dialog listing "Remote Pi" and "Remote MAC" -->
+![Profilauswahl-Dialog](_assets/vsext-select-profile.png)
 
 ## Step 4: Start SSH Remote Debug
 
@@ -50,15 +47,11 @@ Use the **SSH Remote Attach → SSH Profiles → Select SSH Profile...** toolbar
 
 Visual Studio builds the project, deploys the output (if `deployLocalShare` is set), and connects to the target device over SSH to start `vsdbg`.
 
-![Placeholder: Start SSH Remote Debug in toolbar/menu](_assets/vsext-start-debug.png)
-<!-- TODO Screenshot: "SSH Remote Attach" toolbar / Extensions menu with the "Start SSH Remote Debug" command, currently selected profile visible -->
-
 ## Step 5: Debug
 
 After launch (with the `--debug` argument, already set as `remoteAppArgs` in the profiles), `hellodebugger` waits for the attached debugger and then breaks via `Debugger.Break()`. Once Visual Studio stops, Locals, Call Stack, and breakpoints work as usual.
 
-![Placeholder: debugger stopped in Visual Studio](_assets/vsext-debugging.png)
-<!-- TODO Screenshot: Visual Studio in debug mode, stopped at Debugger.Break() in Program.cs, with Locals/Call Stack windows visible -->
+![Debugger angehalten in Visual Studio](_assets/vsext-debugging.png)
 
 **DONE**
 
