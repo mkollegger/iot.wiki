@@ -36,6 +36,23 @@ A simple yet meaningful example that demonstrates how to develop, deploy, and re
 - Cross-platform deployment
 - Remote debugging from Visual Studio/VS Code
 
+#### **[hellodebugger](https://github.com/mkollegger/iot/tree/main/samples/hellodebugger)** - One-Click Remote Debugging with the SSH Remote Attach Extension
+
+A minimal sample built to showcase the **SSH Remote Attach** extension for Visual Studio: build, deploy, and remote-debug a .NET application on a target device (Raspberry Pi, Linux, or macOS) over SSH with a single click – no manual `DebugAdapterHost.Launch` setup required.
+
+**Features:**
+- 🔌 One-click **"Start SSH Remote Debug"** command in Visual Studio
+- 📦 Optional automatic deployment to an SMB share before launch
+- 🎯 Ready-made `SshRemoteAttach` profiles for Raspberry Pi and macOS targets
+- 🧵 Simple `Debugger.Break()` entry point for testing breakpoints, locals, and the call stack
+
+**What You'll Learn:**
+- Installing and configuring the SSH Remote Attach extension
+- Defining `SshRemoteAttach` profiles in `launchSettings.json`
+- One-click remote debugging from Visual Studio 2022/2026
+
+See the [extension setup guide](https://github.com/mkollegger/iot/wiki/setup-sshremotedbg) and the [Visual Studio tutorial](https://github.com/mkollegger/iot/wiki/Tutorials-SshRemoteDebugVs) for the full walkthrough.
+
 ## 🚀 Supported Platforms
 
 The project is designed to be cross-platform and supports: 
@@ -109,6 +126,8 @@ The documentation is divided into the following areas:
 - **[Installation Guide - Raspberry Pi]** *(coming soon)* - Detailed guide for Raspberry Pi setup
 - **[Installation Guide - Linux]** *(coming soon)* - Linux-specific installation steps
 - **[HelloPi Tutorial](https://github.com/mkollegger/iot/tree/main/samples/hellopi)** - Your first entry into IoT development
+- **[SSH Remote Attach Extension Setup](https://github.com/mkollegger/iot/wiki/setup-sshremotedbg)** - Install and configure the Visual Studio extension for one-click SSH remote debugging
+- **[Visual Studio Tutorial: SSH Remote Debugging](https://github.com/mkollegger/iot/wiki/Tutorials-SshRemoteDebugVs)** - Step-by-step walkthrough using the [hellodebugger](https://github.com/mkollegger/iot/tree/main/samples/hellodebugger) sample
 
 ## 🛠️ Development
 
@@ -120,7 +139,8 @@ mkollegger/iot/
 │   ├── Nuget/        # NuGet libraries
 │   └── Tests/        # Unit tests
 ├── samples/          # Sample projects
-│   └── hellopi/      # Raspberry Pi LED example
+│   ├── hellopi/        # Raspberry Pi LED example
+│   └── hellodebugger/  # SSH Remote Attach extension sample
 └── doc/              # Additional documentation
 ```
 
@@ -147,4 +167,4 @@ This project is licensed under the MIT License. For details, see the [LICENSE](h
 
 ---
 
-**Last updated:** January 2026  
+**Last updated:** August 2026  
