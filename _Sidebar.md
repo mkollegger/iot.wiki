@@ -8,7 +8,7 @@
 <summary><strong>💿 Installation</strong></summary>
 
 * [🍓 Raspberry Pi](https://github.com/mkollegger/iot/wiki/Installation-raspberrypi)
-* [🐧 Linux](https://github.com/mkollegger/iot/wiki/Installation-linux)
+* [🐧🍎 Linux/macOS](https://github.com/mkollegger/iot/wiki/Installation-linux-macos)
 
 </details>
 

@@ -3,7 +3,7 @@
 
 In diesem Tutorial wird erklärt, wie ein Deployment auf einen Raspberry Pi funktioniert. Danach wird der Visual Studio Debugger auf dem Pi via SSH gestartet und dann die Applikation mit Debugger gestartet. Dieses Tutorial zeigt, wie das in Visual Studio 2026 und Visual Studio Code funktioniert. Es funktioniert analog in Visual Studio 2022 und Visual Studio 2019.
 ## Was wird benötigt
-- Raspberry Pi - Vorbereitet laut folgender [Anleitung](https://github.com/mkollegger/iot/wiki/Installation-linux)
+- Raspberry Pi - Vorbereitet laut den Anleitungen [Raspberry Pi](https://github.com/mkollegger/iot/wiki/Installation-raspberrypi) und [Linux/macOS](https://github.com/mkollegger/iot/wiki/Installation-linux-macos-de)
 - LED angeschlossen an PIN 21
 - Lokale Version des [hellopi](https://github.com/mkollegger/iot/tree/main/samples/hellopi)
 - Visual Studio 2026 UND/ODER
