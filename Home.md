@@ -49,7 +49,7 @@ A minimal sample built to showcase the **SSH Remote Attach** extension for Visua
 **What You'll Learn:**
 - Installing and configuring the SSH Remote Attach extension
 - Defining `SshRemoteAttach` profiles in `launchSettings.json`
-- One-click remote debugging from Visual Studio 2022/2026
+- One-click remote debugging from Visual Studio 2026
 
 See the [extension setup guide](https://github.com/mkollegger/iot/wiki/setup-sshremotedbg) and the [Visual Studio tutorial](https://github.com/mkollegger/iot/wiki/Tutorials-SshRemoteDebugVs) for the full walkthrough.
 

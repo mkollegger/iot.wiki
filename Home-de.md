@@ -49,7 +49,7 @@ Ein minimales Beispielprojekt, das speziell die **SSH Remote Attach** Extension 
 **Was Sie lernen:**
 - Installation und Konfiguration der SSH Remote Attach Extension
 - Definition von `SshRemoteAttach`-Profilen in `launchSettings.json`
-- Remote-Debugging per Mausklick aus Visual Studio 2022/2026
+- Remote-Debugging per Mausklick aus Visual Studio 2026
 
 Die vollständige Anleitung finden Sie im [Setup-Guide für die Extension](https://github.com/mkollegger/iot/wiki/setup-sshremotedbg-de) und im [Visual Studio Tutorial](https://github.com/mkollegger/iot/wiki/Tutorials-SshRemoteDebugVs-de).
 
